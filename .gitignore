@@ -1,0 +1,7 @@
+target/
+run/
+dist/
+build.log
+jogar_xeon_rx580.ps1
+rx580/modmenu/bin/
+rx580/modmenu/obj/
